@@ -35,6 +35,6 @@
 
 <p align="center">
   <sub>
-    Sede: Via Provinciale, 46 – 25030 Adro (BS) • Sistemi di gestione certificati UNI EN ISO 9001:2015, ISO 25012:2014, ISO/IEC 27001:2022
+    Sede: Via Provinciale, 46 – 25030 Adro (BS) • Certificazione UNI EN ISO 9001:2015
   </sub>
 </p>
