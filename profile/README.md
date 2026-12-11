@@ -35,6 +35,6 @@
 
 <p align="center">
   <sub>
-    Sede: Via Provinciale, 46 – 25030 Adro (BS) • Certificazione UNI EN ISO 9001:2015
+    Sede: Via Provinciale, 46 – 25030 Adro (BS) • Certificazioni UNI EN ISO 9001:2015 & UNI CEI 11352 (ESCo)
   </sub>
 </p>
