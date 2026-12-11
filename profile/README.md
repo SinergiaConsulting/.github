@@ -17,8 +17,8 @@
   <a href="https://www.linkedin.com/company/sinergia-consulting" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Sinergia%20Consulting-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:info@sinergiacons.it">
-    <img src="https://img.shields.io/badge/Email-info@sinergiacons.it-2E7D32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <a href="mailto:sinfo@sinergiacons.it">
+    <img src="https://img.shields.io/badge/Email-sinfo@sinergiacons.it-2E7D32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
 
